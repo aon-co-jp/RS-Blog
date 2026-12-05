@@ -30,6 +30,9 @@
 #define MyAppExeName "rs-blog.exe"
 
 [Setup]
+#ifdef IsArm64
+ArchitecturesAllowed=arm64
+#endif
 PrivilegesRequired=lowest
 AppId={{A1B2C3D4-1111-4A5B-8C6D-2E7F9A0B1C2D}
 AppName={#MyAppName}
