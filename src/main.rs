@@ -16,7 +16,7 @@
 //!
 //! 認証は[`RGit`](https://github.com/aon-co-jp/RGit)/[`RS-Chiketto`](https://github.com/aon-co-jp/RS-Chiketto)で
 //! 先行実装したOTPログイン(固定管理者のみ)をそのまま移植して使用。
-//! ストレージは現時点でJSONファイル永続化(`aruaru-db`/PostgreSQL
+//! ストレージは現時点でJSONファイル永続化(`aruaru-db`/MongoDB
 //! DUAL DB構成への移行は未着手、`CLAUDE.md`のHANDOFF参照)。
 
 mod auth;
@@ -843,7 +843,7 @@ const INDEX_HTML: &str = r#"<!DOCTYPE html>
 <li>プラグイン機構(PHPプラグイン互換レイヤは技術調査段階、未着手)</li>
 <li>メディアライブラリ</li>
 <li>ユーザー・ロール・権限管理(登録アカウント制・アクセス制御の細分化)</li>
-<li><code>aruaru-db</code>/PostgreSQL DUAL DB構成(現状はJSONファイル永続化のみ)</li>
+<li><code>aruaru-db</code>/MongoDB DUAL DB構成(現状はJSONファイル永続化のみ)</li>
 </ul>
 </div>
 
